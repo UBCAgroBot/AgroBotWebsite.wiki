@@ -77,8 +77,8 @@ This page provides an overview of the main technologies used in our website proj
 
   gsap.to(".box", { x: 100, duration: 2, ease: "power2.out" });
 
-- Resources
-  - [Official Documentation](https://gsap.com/docs/v3/)
+- **Resources:**
+  - [Official Docs](https://gsap.com/docs/v3/)
 
 ### Three.js
 
@@ -117,3 +117,5 @@ function animate() {
 }
 animate();
 
+- **Resources:**
+  - [Offical Docs](https://threejs.org/docs/)
