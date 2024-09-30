@@ -1,6 +1,6 @@
-Welcome to the team! This page provides an overview of the main technologies used in our website project, which is built with modern JavaScript libraries and frameworks for performance and scalability.
-Main Technologies
-1. JavaScript
+This page provides an overview of the main technologies used in our website project, which is built with modern JavaScript libraries and frameworks for performance and scalability.
+
+## JavaScript
 
     Description: JavaScript is the primary programming language used to build the website. It is used both for the front-end and for handling user interactions, animations, and logic. We use ECMAScript 6+ syntax (ES6+) to take advantage of modern JavaScript features such as arrow functions, modules, and async/await.
 
@@ -8,9 +8,9 @@ Main Technologies
         [JavaScript Documentation (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
         JavaScript ES6+ Cheatsheet
 
-2. React
+## React
 
-    Description: React is our front-end library for building user interfaces. It allows us to create reusable components and manage the state efficiently. The website is structured using React components, and data is passed through props and states.
+Description: React is our front-end library for building user interfaces. It allows us to create reusable components and manage the state efficiently. The website is structured using React components, and data is passed through props and states.
 
     Key Concepts:
         Components: Reusable UI building blocks that can be functional or class-based.
