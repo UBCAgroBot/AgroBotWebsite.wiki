@@ -80,7 +80,7 @@ This page provides an overview of the main technologies used in our website proj
 - **Resources:**
   - [Official Docs](https://gsap.com/docs/v3/)
 
-### Three.js
+### 5. **Three.js**
 
 **Description:**  
 Three.js is a powerful JavaScript library used to render 3D graphics in the browser. In our project, Three.js is utilized to create interactive 3D elements and visualizations. It's built on top of WebGL, making it easier to create 3D scenes, models, and animations without dealing directly with WebGL APIs.
