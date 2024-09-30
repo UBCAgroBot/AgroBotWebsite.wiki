@@ -116,6 +116,7 @@ function animate() {
     renderer.render(scene, camera);
 }
 animate();
+```
 
 - **Resources:**
   - [Offical Docs](https://threejs.org/docs/)
