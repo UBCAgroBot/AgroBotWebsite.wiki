@@ -51,4 +51,4 @@ This page provides an overview of the main technologies used in our website proj
 
 - Resources to Learn More:
    - [TailwindCSS Official Documentation](https://tailwindcss.com/docs)
-   - TailwindCSS Cheat Sheet
+   - [TailwindCSS Cheat Sheet](https://nerdcave.com/tailwind-cheat-sheet)
