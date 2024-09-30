@@ -1,16 +1,14 @@
-This page provides an overview of the main technologies used in our website project, which is built with modern JavaScript libraries and frameworks for performance and scalability.
+1. JavaScript
 
-## JavaScript
+    Description: JavaScript is the primary programming language used to build the website. It is used both for the front-end and for handling user interactions, animations, and logic. We use ECMAScript 6+ syntax (ES6+) to take advantage of modern JavaScript features such as arrow functions, modules, and async/await.
 
-Description: JavaScript is the primary programming language used to build the website. It is used both for the front-end and for handling user interactions, animations, and logic. We use ECMAScript 6+ syntax (ES6+) to take advantage of modern JavaScript features such as arrow functions, modules, and async/await.
+    Resources to Learn More:
+        [JavaScript Documentation (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+        JavaScript ES6+ Cheatsheet
 
-Resources to Learn 
-- [JavaScript Documentation (MDN)](https://developer.mozilla.org/en-US/docs/Web/
-- JavaScript ES6+ Cheatsheet
+2. React
 
-## React
-
-Description: React is our front-end library for building user interfaces. It allows us to create reusable components and manage the state efficiently. The website is structured using React components, and data is passed through props and states.
+    Description: React is our front-end library for building user interfaces. It allows us to create reusable components and manage the state efficiently. The website is structured using React components, and data is passed through props and states.
 
     Key Concepts:
         Components: Reusable UI building blocks that can be functional or class-based.
@@ -132,11 +130,10 @@ Each of these technologies plays a crucial role in our website development:
     Three.js is used for 3D elements, giving the site a modern, interactive edge.
 
 By combining these technologies, we achieve a fast, responsive, and visually appealing website.
-
 Next Steps:
 
     Make sure to familiarize yourself with the tools mentioned above.
     Check out the Project Setup for instructions on how to install dependencies and run the project locally.
     For questions, reach out to the team in the #dev-help channel.
 
-This tech stack overview page gives a high-level description of each tool and library used in the website project. You can adapt and expand it based on the specific details and practices of your project. Once written, you can create this as part of the GitHub wiki, linking to other pages for further details (like installation, development setup, etc.).
+You can paste this content directly into your GitHub Wiki to serve as the Tech Stack Overview page. Be sure to adjust any specific links (like link-to-setup-guide or communication tool links) based on your project’s needs.
