@@ -1,6 +1,6 @@
 # Tech Stack Overview
 
-Welcome to the team! This page provides an overview of the main technologies used in our website project, which is built with modern JavaScript libraries and frameworks for performance and scalability.
+This page provides an overview of the main technologies used in our website project, which is built with modern JavaScript libraries and frameworks for performance and scalability.
 
 ## Main Technologies
 
@@ -47,3 +47,9 @@ Welcome to the team! This page provides an overview of the main technologies use
   <div class="bg-blue-500 text-white p-4">
     This is a TailwindCSS-styled div.
   </div>
+  ```
+
+Resources to Learn More:
+
+    [TailwindCSS Official Documentation](https://tailwindcss.com/docs)
+    TailwindCSS Cheat Sheet
