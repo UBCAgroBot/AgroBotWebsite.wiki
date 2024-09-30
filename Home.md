@@ -35,7 +35,7 @@ This page provides an overview of the main technologies used in our website proj
 ---
 
 ### 3. **TailwindCSS**
-- **Description:** TailwindCSS is our utility-first CSS framework that allows us to style components with ease by using pre-defined utility classes. This helps to keep CSS minimal, easy to manage, and scalable, while avoiding deeply nested CSS styles.
+- **Description:** TailwindCSS is our utility-first CSS framework that allows us to style components with ease by using pre-defined utility classes. 
 
 - **Key Concepts:**
   - **Utility Classes**: TailwindCSS uses a set of classes for padding, margin, text size, colors, etc.
@@ -52,3 +52,22 @@ This page provides an overview of the main technologies used in our website proj
 - Resources to Learn More:
    - [TailwindCSS Official Documentation](https://tailwindcss.com/docs)
    - [TailwindCSS Cheat Sheet](https://nerdcave.com/tailwind-cheat-sheet)
+
+### 4. **GSAP (GreenSock Animation Platform)**
+
+- **Description:** GSAP is used for creating high-performance, customizable animations on the website. GSAP allows us to animate elements in the DOM, from simple transitions to complex sequences.
+
+- **Key Concepts:**
+  - **Tween**: The basic animation unit in GSAP that handles animating a property from one value to another.
+  - **Timeline**: A sequence of tweens that can be played in order or with overlap.
+  - **Ease**: Controls the rate of change in an animation (e.g., ease-in, ease-out).
+
+- **Example:**
+
+  ```javascript
+  import { gsap } from "gsap";
+
+  gsap.to(".box", { x: 100, duration: 2, ease: "power2.out" });
+
+- Resources
+  - [Official Documentation](https://gsap.com/docs/v3/)
