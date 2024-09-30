@@ -28,6 +28,14 @@ This page provides an overview of the main technologies used in our website proj
   - `/src/components` – Contains reusable React components.
   - `/src/pages` – Contains the different pages of the website.
 
+- **Example:**
+  - ```js
+    useEffect(() => {
+        setText("");
+        setIndex(0);
+    }, [wordIndex, messages]);
+   ```
+
 - **Resources to Learn More:**
   - [Official React Documentation](https://reactjs.org/)
   - [React Hooks Overview](https://reactjs.org/docs/hooks-overview.html)
@@ -71,3 +79,41 @@ This page provides an overview of the main technologies used in our website proj
 
 - Resources
   - [Official Documentation](https://gsap.com/docs/v3/)
+
+### Three.js
+
+**Description:**  
+Three.js is a powerful JavaScript library used to render 3D graphics in the browser. In our project, Three.js is utilized to create interactive 3D elements and visualizations. It's built on top of WebGL, making it easier to create 3D scenes, models, and animations without dealing directly with WebGL APIs.
+
+**Key Concepts:**
+- **Scene**: The container where objects, cameras, and lights are placed.
+- **Camera**: Defines what part of the 3D space the viewer sees.
+- **Renderer**: Responsible for rendering the scene using WebGL.
+- **Meshes**: 3D objects that are rendered in the scene, usually consisting of geometry and materials.
+
+**Example:**
+
+```javascript
+import * as THREE from 'three';
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer();
+renderer.setSize(window.innerWidth, window.innerHeight);
+document.body.appendChild(renderer.domElement);
+
+const geometry = new THREE.BoxGeometry();
+const material = new THREE.MeshBasicMaterial({ color: 0x00ff00 });
+const cube = new THREE.Mesh(geometry, material);
+scene.add(cube);
+
+camera.position.z = 5;
+
+function animate() {
+    requestAnimationFrame(animate);
+    cube.rotation.x += 0.01;
+    cube.rotation.y += 0.01;
+    renderer.render(scene, camera);
+}
+animate();
+
